@@ -1,0 +1,17 @@
+{
+  "nome": "base 7B 8 bits",
+  "modeloBilhoes": 7,
+  "bitsPorPeso": 8,
+  "tokensEntrada": 512,
+  "tokensSaida": 256,
+  "batch": 1,
+  "cacheKv": true,
+  "especulacao": { "ativa": false, "rascunhoBilhoes": 0.7, "taxaAceitacao": 0.7, "tokensPorRodada": 4 },
+  "hardware": { "larguraBandaGBs": 200, "tflops": 40, "potenciaW": 45 },
+  "orcamento": {
+    "latenciaMaxMsPorToken": 50,
+    "energiaMaxJPorToken": 2,
+    "energiaTotalMaxJ": 600,
+    "tempoTotalMaxS": 12
+  }
+}
