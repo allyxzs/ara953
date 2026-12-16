@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="10" fill="#3a2a1a"/>
+  <!-- corrente e argola -->
+  <g fill="none" stroke="#c9a24d" stroke-width="3">
+    <circle cx="52" cy="34" r="4"/><circle cx="72" cy="24" r="4"/><circle cx="96" cy="20" r="4"/>
+    <circle cx="120" cy="24" r="4"/><circle cx="140" cy="34" r="4"/>
+  </g>
+  <circle cx="96" cy="44" r="13" fill="none" stroke="#b08a3e" stroke-width="6"/>
+  <!-- coroa -->
+  <g fill="#b08a3e" stroke="#6e521f">
+    <rect x="78" y="54" width="7" height="12"/><rect x="87" y="54" width="7" height="12"/>
+    <rect x="96" y="54" width="7" height="12"/><rect x="105" y="54" width="7" height="12"/>
+  </g>
+  <!-- caixa e mostrador -->
+  <circle cx="96" cy="118" r="62" fill="#b08a3e" stroke="#6e521f" stroke-width="3"/>
+  <circle cx="96" cy="118" r="50" fill="#f6ecd4" stroke="#6e521f" stroke-width="2"/>
+  <!-- engrenagens -->
+  <g fill="#c9a24d" stroke="#8a6a2a" stroke-width="1.5">
+    <path d="M66 88 l3 7 7-2 0 8 7 2 -4 6 6 4 -7 3 2 7 -8 0 -2 7 -6-4 -5 5 -3-7 -7 2 0-8 -7-2 4-6 -6-4 7-3 -2-7 8 0 2-7 6 4 5-5 3 7 7-2z" transform="translate(4,2) scale(.9)"/>
+    <circle cx="68" cy="100" r="7" fill="#f6ecd4"/>
+    <path d="M126 128 l2 6 6-1 0 6 6 2 -3 5 5 3 -6 3 2 6 -7 0 -1 6 -5-3 -4 4 -2-6 -6 1 0-6 -6-2 3-5 -5-3 6-3 -2-6 7 0 1-6 5 3 4-4 2 6 6-1z" transform="translate(-2,-4) scale(.92)"/>
+    <circle cx="122" cy="134" r="6" fill="#f6ecd4"/>
+  </g>
+  <!-- ponteiros: vermelho latência, verde energia -->
+  <line x1="96" y1="118" x2="82" y2="82" stroke="#a33b2e" stroke-width="5" stroke-linecap="round"/>
+  <line x1="96" y1="118" x2="122" y2="98" stroke="#3e6b4f" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="96" cy="118" r="6" fill="#b08a3e" stroke="#6e521f" stroke-width="2"/>
+  <!-- medidor de bateria -->
+  <rect x="72" y="146" width="44" height="13" fill="#e9d9ae" stroke="#4a3419" stroke-width="2"/>
+  <rect x="118" y="150" width="4" height="5" fill="#4a3419"/>
+  <rect x="74" y="148" width="9" height="9" fill="#3e6b4f"/>
+  <rect x="85" y="148" width="9" height="9" fill="#3e6b4f"/>
+  <text x="96" y="188" font-family="Georgia,serif" font-size="14" letter-spacing="3" fill="#f6ecd4" text-anchor="middle">ARA 953</text>
+</svg>

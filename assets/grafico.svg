@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="520" viewBox="0 0 820 520">
+<rect width="100%" height="100%" fill="#2e2118"/>
+<rect x="14" y="14" width="792" height="492" rx="18" fill="#f6ecd4" stroke="#b08a3e" stroke-width="6"/>
+<circle cx="52" cy="52" r="16" fill="none" stroke="#b08a3e" stroke-width="5"/>
+<rect x="44" y="66" width="16" height="12" fill="#b08a3e"/>
+<text x="84" y="48" font-family="Georgia,serif" font-size="22" fill="#4a3419">ARA 953 · Trade-off latência × energia (estimativa rotulada)</text>
+<text x="84" y="70" font-family="monospace" font-size="12" fill="#7a5c2e">variantes da demo · eixos em escala log · modelo de brinquedo, não é benchmark</text>
+<line x1="122.8" y1="96" x2="122.8" y2="440" stroke="#d9c69a" stroke-width="1"/>
+<text x="122.8" y="460" font-family="monospace" font-size="11" fill="#7a5c2e" text-anchor="middle">10</text>
+<line x1="248.4" y1="96" x2="248.4" y2="440" stroke="#d9c69a" stroke-width="1"/>
+<text x="248.4" y="460" font-family="monospace" font-size="11" fill="#7a5c2e" text-anchor="middle">20</text>
+<line x1="414.4" y1="96" x2="414.4" y2="440" stroke="#d9c69a" stroke-width="1"/>
+<text x="414.4" y="460" font-family="monospace" font-size="11" fill="#7a5c2e" text-anchor="middle">50</text>
+<line x1="540.1" y1="96" x2="540.1" y2="440" stroke="#d9c69a" stroke-width="1"/>
+<text x="540.1" y="460" font-family="monospace" font-size="11" fill="#7a5c2e" text-anchor="middle">100</text>
+<line x1="665.7" y1="96" x2="665.7" y2="440" stroke="#d9c69a" stroke-width="1"/>
+<text x="665.7" y="460" font-family="monospace" font-size="11" fill="#7a5c2e" text-anchor="middle">200</text>
+<line x1="110" y1="399.8" x2="760" y2="399.8" stroke="#d9c69a" stroke-width="1"/>
+<text x="102" y="403.8" font-family="monospace" font-size="11" fill="#7a5c2e" text-anchor="end">0.2</text>
+<line x1="110" y1="336.5" x2="760" y2="336.5" stroke="#d9c69a" stroke-width="1"/>
+<text x="102" y="340.5" font-family="monospace" font-size="11" fill="#7a5c2e" text-anchor="end">0.5</text>
+<line x1="110" y1="288.6" x2="760" y2="288.6" stroke="#d9c69a" stroke-width="1"/>
+<text x="102" y="292.6" font-family="monospace" font-size="11" fill="#7a5c2e" text-anchor="end">1</text>
+<line x1="110" y1="240.6" x2="760" y2="240.6" stroke="#d9c69a" stroke-width="1"/>
+<text x="102" y="244.6" font-family="monospace" font-size="11" fill="#7a5c2e" text-anchor="end">2</text>
+<line x1="110" y1="177.3" x2="760" y2="177.3" stroke="#d9c69a" stroke-width="1"/>
+<text x="102" y="181.3" font-family="monospace" font-size="11" fill="#7a5c2e" text-anchor="end">5</text>
+<line x1="110" y1="129.4" x2="760" y2="129.4" stroke="#d9c69a" stroke-width="1"/>
+<text x="102" y="133.4" font-family="monospace" font-size="11" fill="#7a5c2e" text-anchor="end">10</text>
+<rect x="110" y="96" width="650" height="344" fill="none" stroke="#b08a3e" stroke-width="2"/>
+<text x="435" y="482" font-family="Georgia,serif" font-size="13" fill="#4a3419" text-anchor="middle">latência (ms/token) → menor é mais rápido</text>
+<text x="34" y="268" font-family="Georgia,serif" font-size="13" fill="#4a3419" text-anchor="middle" transform="rotate(-90 34 268)">energia (J/token) → menor gasta menos</text>
+<line x1="414.4" y1="96" x2="414.4" y2="440" stroke="#a33b2e" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="420.4" y="112" font-family="monospace" font-size="11" fill="#a33b2e">orçamento 50 ms/token</text>
+<line x1="110" y1="240.6" x2="760" y2="240.6" stroke="#a33b2e" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="754" y="232.6" font-family="monospace" font-size="11" fill="#a33b2e" text-anchor="end">orçamento 2 J/token</text>
+<circle cx="360.1" cy="251.7" r="8" fill="#8a7a5c" stroke="#4a3419" stroke-width="2"/>
+<circle cx="360.1" cy="251.7" r="3" fill="#f6ecd4"/>
+<text x="374.1" y="249.7" font-family="Georgia,serif" font-size="13" fill="#4a3419">base 7B 8 bits</text>
+<text x="374.1" y="265.7" font-family="monospace" font-size="11" fill="#7a5c2e">37.04 ms · 1.7044 J</text>
+<circle cx="382.6" cy="335.8" r="8" fill="#8a7a5c" stroke="#4a3419" stroke-width="2"/>
+<circle cx="382.6" cy="335.8" r="3" fill="#f6ecd4"/>
+<text x="396.6" y="333.8" font-family="Georgia,serif" font-size="13" fill="#4a3419">batch 4</text>
+<text x="396.6" y="349.8" font-family="monospace" font-size="11" fill="#7a5c2e">41.95 ms · 0.5050 J</text>
+<circle cx="244.2" cy="294.8" r="8" fill="#8a7a5c" stroke="#4a3419" stroke-width="2"/>
+<circle cx="244.2" cy="294.8" r="3" fill="#f6ecd4"/>
+<text x="258.2" y="292.8" font-family="Georgia,serif" font-size="13" fill="#4a3419">quantização 4 bits</text>
+<text x="258.2" y="308.8" font-family="monospace" font-size="11" fill="#7a5c2e">19.54 ms · 0.9138 J</text>
+<circle cx="686.5" cy="128.5" r="8" fill="#8a7a5c" stroke="#4a3419" stroke-width="2"/>
+<circle cx="686.5" cy="128.5" r="3" fill="#f6ecd4"/>
+<text x="700.5" y="126.5" font-family="Georgia,serif" font-size="13" fill="#4a3419">sem cache KV</text>
+<text x="700.5" y="142.5" font-family="monospace" font-size="11" fill="#7a5c2e">224.40 ms · 10.1357 J</text>
+<circle cx="245.9" cy="293.4" r="8" fill="#8a7a5c" stroke="#4a3419" stroke-width="2"/>
+<circle cx="245.9" cy="293.4" r="3" fill="#f6ecd4"/>
+<text x="259.9" y="291.4" font-family="Georgia,serif" font-size="13" fill="#4a3419">especulação simulada</text>
+<text x="259.9" y="307.4" font-family="monospace" font-size="11" fill="#7a5c2e">19.73 ms · 0.9320 J</text>
+<circle cx="195.2" cy="399.4" r="11" fill="#3e6b4f" stroke="#4a3419" stroke-width="2"/>
+<circle cx="195.2" cy="399.4" r="3" fill="#f6ecd4"/>
+<text x="212.2" y="397.4" font-family="Georgia,serif" font-size="13" fill="#4a3419">combinada econômica</text>
+<text x="212.2" y="413.4" font-family="monospace" font-size="11" fill="#7a5c2e">14.91 ms · 0.2012 J</text>
+<text x="40" y="492" font-family="monospace" font-size="11.5" fill="#7a5c2e">verde tracejado = frente de Pareto · ponto verde = recomendada (combinada econômica) · meça no hardware real antes de decidir</text>
+</svg>
